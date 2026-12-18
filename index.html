@@ -8,14 +8,20 @@
 <title>ABU TURAB EXPORTS AND IMPORTS PVT LTD | Global Trade</title>
 <meta name="description" content="ABU TURAB EXPORTS AND IMPORTS PVT LTD. International import, export, sourcing and global trading inquiries. Daska, Pakistan.">
 <meta name="keywords" content="Abu Turab Exports and Imports, international trading, import export Pakistan, home appliances, electronics, textiles, Daska">
+
 <style>
 :root{
---bg:#061329;--panel:#0b1e38;--panel2:#102949;
---blue:#087eff;--cyan:#44d8ff;--white:#f5f9ff;
---muted:#a3b6cf;--border:rgba(100,175,255,.19);
+--bg:#061329;
+--panel:#0b1e38;
+--panel2:#102949;
+--blue:#087eff;
+--cyan:#44d8ff;
+--white:#f5f9ff;
+--muted:#a3b6cf;
+--border:rgba(100,175,255,.19);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
+html{scroll-behavior:smooth;scroll-padding-top:150px}
 body{font-family:Arial,sans-serif;background:var(--bg);color:var(--white);line-height:1.65;overflow-x:hidden}
 a{text-decoration:none;color:inherit}
 button,input,select,textarea{font:inherit}
@@ -28,19 +34,63 @@ h1,h2,h3{line-height:1.2}
 .heading{text-align:center;margin-bottom:42px}
 .heading h2{font-size:clamp(30px,5vw,45px)}
 .heading p{max-width:680px;margin:13px auto;color:var(--muted);font-size:14px}
-.navbar{position:fixed;top:0;width:100%;z-index:1000;background:#061329ed;backdrop-filter:blur(18px);border-bottom:1px solid var(--border)}
-.navinner{height:78px;display:flex;align-items:center;justify-content:space-between;gap:15px}
-.logo{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:900;letter-spacing:1px}
-.logo-icon{height:45px;width:45px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(135deg,#168bff,#54e1ff);color:#061329;font-size:18px;box-shadow:0 0 25px #168bff66}
+
+/* PREMIUM PROFESSIONAL NAVIGATION */
+.navbar{
+position:fixed;top:0;width:100%;z-index:1000;
+background:rgba(4,15,32,.96);
+backdrop-filter:blur(22px);
+border-bottom:1px solid rgba(68,216,255,.2);
+box-shadow:0 8px 35px #0005;
+}
+.navinner{
+min-height:85px;
+display:flex;align-items:center;justify-content:space-between;gap:20px;
+}
+.logo{display:flex;align-items:center;gap:11px;font-size:13px;font-weight:900;letter-spacing:1px;flex-shrink:0}
+.logo-icon{
+height:48px;width:48px;display:grid;place-items:center;
+border-radius:13px;
+background:linear-gradient(135deg,#168bff,#54e1ff);
+color:#061329;font-size:19px;
+box-shadow:0 0 25px #168bff66;
+}
 .logo small{display:block;color:var(--cyan);font-size:9px;letter-spacing:2px}
-.navlinks{display:flex;align-items:center;gap:18px}
-.navlinks a{font-size:11px;color:#d1e4fa;transition:.2s}
-.navlinks a:hover{color:var(--cyan)}
-.btn{border:1px solid #168bff;background:linear-gradient(110deg,#0875ef,#20baf3);padding:12px 20px;border-radius:8px;color:white;font-size:12px;font-weight:bold;display:inline-flex;justify-content:center;align-items:center;gap:8px;transition:.3s}
+
+.navlinks{
+display:flex;align-items:center;justify-content:center;
+gap:6px;flex:1;
+}
+.navlinks a{
+display:flex;flex-direction:column;align-items:center;justify-content:center;
+gap:4px;min-width:68px;padding:10px 9px;
+border:1px solid transparent;border-radius:11px;
+color:#d1e4fa;font-size:9px;font-weight:bold;letter-spacing:.5px;
+transition:.3s;
+}
+.navlinks a .nav-icon{font-size:18px;line-height:1.2;color:#53caff}
+.navlinks a:hover,.navlinks a.active{
+background:linear-gradient(145deg,#123b63,#0b2949);
+border-color:#258fff88;
+color:#fff;
+box-shadow:0 5px 18px #087bff25;
+transform:translateY(-2px);
+}
+.navlinks a:hover .nav-icon,.navlinks a.active .nav-icon{color:#fff}
+.btn{
+border:1px solid #168bff;
+background:linear-gradient(110deg,#0875ef,#20baf3);
+padding:12px 20px;border-radius:8px;color:white;
+font-size:12px;font-weight:bold;
+display:inline-flex;justify-content:center;align-items:center;gap:8px;
+transition:.3s;
+}
 .btn:hover{transform:translateY(-4px);box-shadow:0 10px 28px #087bff55}
 .outline{background:transparent;border-color:#45baff}
-.menu{display:none;background:none;border:0;color:white;font-size:25px}
-.hero{min-height:790px;padding:150px 0 65px;display:flex;align-items:center;position:relative;overflow:hidden}
+.nav-cta{white-space:nowrap}
+.menu{display:none;background:#102949;border:1px solid var(--border);color:white;font-size:22px;border-radius:9px;padding:9px 13px}
+
+.hero{min-height:790px;padding:165px 0 65px;display:flex;align-items:center;position:relative;overflow:hidden}
 .hero:before{content:"";position:absolute;width:500px;height:500px;background:#087eff;filter:blur(180px);opacity:.16;right:0;top:100px}
 .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}
 .hero h1{font-size:clamp(40px,6vw,73px);letter-spacing:-2px;margin:18px 0}
@@ -147,29 +197,47 @@ input:focus,textarea:focus,select:focus{border-color:var(--cyan)}
 .reveal.show{opacity:1;transform:none}
 .back{position:fixed;right:20px;bottom:20px;background:#087eff;color:white;border:0;border-radius:9px;width:43px;height:43px;display:none;z-index:900}
 .back.show{display:block}
-@media(max-width:900px){
- .navlinks{display:none;position:absolute;top:78px;left:0;width:100%;background:#061329;padding:20px;flex-direction:column;align-items:flex-start}
- .navlinks.open{display:flex}.menu{display:block}
- .nav-cta{display:none}
- .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
- .hero-photo{height:350px}
- .grid,.product-grid,.gallery{grid-template-columns:repeat(2,1fr)}
- .process{grid-template-columns:repeat(2,1fr)}
+
+/* TABLET AND MOBILE NAVIGATION */
+@media(max-width:1050px){
+.navinner{flex-wrap:wrap;padding:12px 0}
+.navlinks{order:3;width:100%;flex:0 0 100%;justify-content:flex-start;overflow-x:auto;padding:7px 2px 10px;scrollbar-width:thin;scrollbar-color:#168bff #102949}
+.navlinks a{min-width:78px;flex:0 0 auto}
+.nav-cta{margin-left:auto}
+.menu{display:none}
+}
+@media(max-width:700px){
+html{scroll-padding-top:160px}
+.navinner{min-height:70px;gap:8px}
+.logo{font-size:11px}
+.logo-icon{height:40px;width:40px}
+.logo small{font-size:8px}
+.nav-cta{padding:10px 11px;font-size:10px}
+.navlinks{gap:5px}
+.navlinks a{min-width:73px;padding:8px 6px;font-size:8px}
+.navlinks a .nav-icon{font-size:17px}
+.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+.hero-photo{height:350px}
+.grid,.product-grid,.gallery{grid-template-columns:repeat(2,1fr)}
+.process{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:550px){
- section{padding:70px 0}
- .hero{min-height:auto;padding:130px 0 50px}
- .grid,.product-grid,.gallery,.benefits{grid-template-columns:1fr}
- .trust{grid-template-columns:repeat(2,1fr)}
- .trust div:nth-child(2){border-right:0}
- .trust div:nth-child(-n+2){border-bottom:1px solid var(--border)}
- .process{grid-template-columns:1fr 1fr}
- .modal-products{grid-template-columns:repeat(2,1fr)}
- .about-copy h2{font-size:32px}
- .footer-grid{grid-template-columns:1fr}
+section{padding:70px 0}
+.hero{min-height:auto;padding:170px 0 50px}
+.grid,.product-grid,.gallery,.benefits{grid-template-columns:1fr}
+.trust{grid-template-columns:repeat(2,1fr)}
+.trust div:nth-child(2){border-right:0}
+.trust div:nth-child(-n+2){border-bottom:1px solid var(--border)}
+.process{grid-template-columns:1fr 1fr}
+.modal-products{grid-template-columns:repeat(2,1fr)}
+.about-copy h2{font-size:32px}
+.footer-grid{grid-template-columns:1fr}
+.nav-cta{font-size:9px;padding:9px 10px}
+.navlinks a{min-width:68px}
 }
 </style>
 </head>
+
 <body>
 
 <header class="navbar">
@@ -178,21 +246,23 @@ input:focus,textarea:focus,select:focus{border-color:var(--cyan)}
 <div class="logo-icon">AT</div>
 <div>ABU TURAB<small>EXPORTS & IMPORTS PVT LTD</small></div>
 </a>
+
 <nav class="navlinks" id="navlinks">
-<a href="#home">HOME</a>
-<a href="#about">ABOUT</a>
-<a href="#services">SERVICES</a>
-<a href="#categories">CATEGORIES</a>
-<a href="#catalogue">PRODUCTS</a>
-<a href="#gallery">GALLERY</a>
-<a href="#contact">CONTACT</a>
+<a href="#home"><span class="nav-icon">⌂</span>HOME</a>
+<a href="#about"><span class="nav-icon">▣</span>ABOUT</a>
+<a href="#categories"><span class="nav-icon">▦</span>CATEGORIES</a>
+<a href="#services"><span class="nav-icon">⚙</span>SERVICES</a>
+<a href="#catalogue"><span class="nav-icon">▤</span>PRODUCTS</a>
+<a href="#gallery"><span class="nav-icon">▧</span>GALLERY</a>
+<a href="#contact"><span class="nav-icon">✉</span>CONTACT</a>
 </nav>
+
 <a class="btn nav-cta" href="#contact">BUSINESS INQUIRY ↗</a>
-<button class="menu" id="menu">☰</button>
 </div>
 </header>
 
 <main>
+
 <section class="hero" id="home">
 <div class="container">
 <div class="hero-grid">
@@ -240,6 +310,14 @@ input:focus,textarea:focus,select:focus{border-color:var(--cyan)}
 </div>
 </section>
 
+<!-- CATEGORIES NOW APPEAR BEFORE SERVICES -->
+<section id="categories">
+<div class="container">
+<div class="heading reveal"><div class="eyebrow">OUR PRODUCT RANGE</div><h2>Explore Trading <span class="gradient">Categories</span></h2><p>Click any category to explore its product range, descriptions and inquiry options.</p></div>
+<div class="grid" id="categoryGrid"></div>
+</div>
+</section>
+
 <section class="dark" id="services">
 <div class="container">
 <div class="heading reveal"><div class="eyebrow">WHAT WE DO</div><h2>Our <span class="gradient">Business Services</span></h2><p>Explore the services and trading areas available for business discussions.</p></div>
@@ -254,21 +332,12 @@ input:focus,textarea:focus,select:focus{border-color:var(--cyan)}
 </div>
 </section>
 
-<section id="categories">
-<div class="container">
-<div class="heading reveal"><div class="eyebrow">OUR PRODUCT RANGE</div><h2>Explore Trading <span class="gradient">Categories</span></h2><p>Click any category to explore its product range, descriptions and inquiry options.</p></div>
-<div class="grid" id="categoryGrid"></div>
-</div>
-</section>
-
 <section class="dark" id="catalogue">
 <div class="container">
 <div class="heading reveal"><div class="eyebrow">PRODUCT DISCOVERY</div><h2>Product <span class="gradient">Catalogue</span></h2><p>Explore example products and send inquiries about your requirements.</p></div>
 <div class="searchbar">
 <input id="search" type="search" placeholder="Search products, e.g. refrigerator...">
-<select id="sort">
-<option value="all">All Categories</option>
-</select>
+<select id="sort"><option value="all">All Categories</option></select>
 </div>
 <div class="filters" id="filters"></div>
 <div class="product-grid" id="productGrid"></div>
@@ -339,10 +408,12 @@ input:focus,textarea:focus,select:focus{border-color:var(--cyan)}
 <p>ABU TURAB EXPORTS AND IMPORTS PVT LTD</p>
 <div class="item">📍 Location<small>Daska, Pakistan</small></div>
 <div class="item">🌐 Business<small>Import • Export • International Trading</small></div>
-<div class="item">✉️ Email<small>Official email to be added</small></div>
-<div class="item">📞 WhatsApp<small>Official contact number to be added</small></div>
+<div class="item">✉️ Email<small><a href="mailto:azaamalirajpoot811@gmail.com">azaamalirajpoot811@gmail.com</a></small></div>
+<div class="item">📞 Phone / WhatsApp<small><a href="https://wa.me/923160370149" target="_blank" rel="noopener">+92 316 0370149</a></small></div>
 <div class="item">🤝 Partnerships<small>Buyer, supplier and B2B inquiries</small></div>
+<a class="btn" style="margin-top:20px" href="https://wa.me/923160370149" target="_blank" rel="noopener">CHAT ON WHATSAPP ↗</a>
 </div>
+
 <form class="contact-form reveal" id="contactForm">
 <h3>Business Inquiry Form</h3>
 <label>Full Name</label><input name="name" required placeholder="Your name">
@@ -352,7 +423,7 @@ input:focus,textarea:focus,select:focus{border-color:var(--cyan)}
 <label>Product / Category</label><input name="product" id="inquiryProduct" required placeholder="Product name">
 <label>Quantity / Destination</label><input name="quantity" placeholder="Quantity and destination">
 <label>Message</label><textarea name="message" required placeholder="Write your requirements..."></textarea>
-<button class="btn" style="width:100%;margin-top:17px">PREPARE BUSINESS INQUIRY ↗</button>
+<button class="btn" style="width:100%;margin-top:17px">SEND INQUIRY ON WHATSAPP ↗</button>
 <p id="status" style="color:#68d9ff;font-size:12px;margin-top:12px" aria-live="polite"></p>
 </form>
 </div>
@@ -374,8 +445,13 @@ input:focus,textarea:focus,select:focus{border-color:var(--cyan)}
 <footer class="footer">
 <div class="container">
 <div class="footer-grid">
-<div><div class="logo"><div class="logo-icon">AT</div><div>ABU TURAB<small>EXPORTS AND IMPORTS PVT LTD</small></div></div><p>International trade, product sourcing and business opportunities.<br>Daska, Pakistan.</p></div>
-<div><h4>QUICK LINKS</h4><a href="#about">About Company</a><a href="#services">Our Services</a><a href="#categories">Product Categories</a><a href="#gallery">Gallery</a></div>
+<div>
+<div class="logo"><div class="logo-icon">AT</div><div>ABU TURAB<small>EXPORTS AND IMPORTS PVT LTD</small></div></div>
+<p>International trade, product sourcing and business opportunities.<br>Daska, Pakistan.</p>
+<p style="margin-top:12px"><a href="mailto:azaamalirajpoot811@gmail.com">azaamalirajpoot811@gmail.com</a></p>
+<p><a href="https://wa.me/923160370149" target="_blank" rel="noopener">+92 316 0370149</a></p>
+</div>
+<div><h4>QUICK LINKS</h4><a href="#about">About Company</a><a href="#categories">Product Categories</a><a href="#services">Our Services</a><a href="#gallery">Gallery</a></div>
 <div><h4>BUSINESS</h4><a href="#catalogue">Product Catalogue</a><a href="#process">Trading Process</a><a href="#faq">FAQs</a><a href="#contact">Contact</a></div>
 </div>
 <div class="copyright">© <span id="year"></span> ABU TURAB EXPORTS AND IMPORTS PVT LTD. All Rights Reserved.<br>Daska, Pakistan.</div>
@@ -573,26 +649,33 @@ document.getElementById('inquiryProduct').value=name;
 document.getElementById('contact').scrollIntoView({behavior:'smooth'});
 }
 
+/* FORM SENDS THE INQUIRY DIRECTLY TO WHATSAPP */
 document.getElementById('contactForm').addEventListener('submit',function(e){
 e.preventDefault();
 let d=new FormData(this);
 let message=
 `ABU TURAB EXPORTS AND IMPORTS PVT LTD - BUSINESS INQUIRY\n\n`+
 `Name: ${d.get('name')}\nEmail: ${d.get('email')}\nType: ${d.get('type')}\nProduct: ${d.get('product')}\nQuantity/Destination: ${d.get('quantity')}\nMessage: ${d.get('message')}`;
-let status=document.getElementById('status');
-if(navigator.clipboard&&navigator.clipboard.writeText){
-navigator.clipboard.writeText(message).then(()=>{
-status.textContent='Inquiry copied successfully. Please send it to the company using its official contact details.';
-}).catch(()=>{status.textContent='Please copy your inquiry details and send them through your official contact channel.'});
-}else{status.textContent='Your inquiry is ready. Please copy your details and send them using your official contact channel.'}
+
+let whatsappURL='https://wa.me/923160370149?text='+encodeURIComponent(message);
+window.open(whatsappURL,'_blank');
+document.getElementById('status').textContent='Your WhatsApp inquiry is ready. Please press Send in WhatsApp to deliver it.';
 });
 
-document.getElementById('menu').onclick=()=>{
-document.getElementById('navlinks').classList.toggle('open');
-};
-document.querySelectorAll('.navlinks a').forEach(a=>a.onclick=()=>{
-document.getElementById('navlinks').classList.remove('open');
+/* ACTIVE NAVIGATION HIGHLIGHT */
+const navLinks=document.querySelectorAll('.navlinks a');
+const pageSections=document.querySelectorAll('main section[id]');
+const sectionObserver=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+navLinks.forEach(link=>{
+link.classList.toggle('active',link.getAttribute('href')==='#'+entry.target.id);
 });
+}
+});
+},{rootMargin:'-25% 0px -65% 0px'});
+pageSections.forEach(section=>sectionObserver.observe(section));
+
 document.getElementById('year').textContent=new Date().getFullYear();
 document.getElementById('back').onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
 window.addEventListener('scroll',()=>document.getElementById('back').classList.toggle('show',window.scrollY>400));
@@ -602,10 +685,11 @@ entries.forEach(e=>{
 if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}
 });
 },{threshold:.08});
-function observeNew(){document.querySelectorAll('.reveal:not(.show)').forEach(el=>observer.observe(el))}
+
+function observeNew(){
+document.querySelectorAll('.reveal:not(.show)').forEach(el=>observer.observe(el));
+}
 observeNew();
-const originalObserver=observer;
-// Observe category cards once they are inserted
 document.querySelectorAll('.card.reveal').forEach(el=>observer.observe(el));
 </script>
 </body>
